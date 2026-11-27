@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using this work."
+type: software
+title: "Hardware-Aware Resource-Shared FPGA Architecture for Spacecraft Attitude Estimation Using MEKF"
+authors:
+  - family-names: "Sayin"
+    given-names: "Emre"
+  - family-names: "Bayezit"
+    given-names: "Ismail"
