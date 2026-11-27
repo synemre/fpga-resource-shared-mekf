@@ -54,6 +54,21 @@ The nominal recurrent update takes 27,378 clocks, or 273.8 µs at 100 MHz. The c
 
 The paper reports a physical FPGA-in-the-loop (FIL) run of 10,001 updates, with 430,043 matching state words and 1,450,145 checked protocol responses. The public test exercises standalone RTL. The full MATLAB/Simulink models, physical FIL records and transport wrapper are excluded. The full FIL system has unresolved reset and FIFO clock-domain crossings. Flight qualification and statistical calibration of the estimator's uncertainty remain open. Results reproduced specifically from this package are listed in the [verification report](docs/verification.md).
 
-## Citation and licensing
+## Citation
 
-Use the author and title metadata in [CITATION.cff](CITATION.cff) when citing the software accompanying the manuscript. License selection and redistribution approval are pending confirmation from the authors and relevant rights holders. A LICENSE file will be added after approval.
+This repository accompanies the following manuscript:
+
+**Sayin, E.; Bayezit, I.**
+*Hardware-Aware Resource-Shared FPGA Architecture for Spacecraft Attitude Estimation Using MEKF.*
+Manuscript in preparation.
+
+If you use this FPGA implementation in your research, please cite the
+software using the information provided in [CITATION.cff](CITATION.cff).
+
+The manuscript's publication details and DOI will be added once available.
+
+## License
+
+This project is licensed under the **BSD 3-Clause License**.
+
+See the [LICENSE](LICENSE) file for the full license terms.
